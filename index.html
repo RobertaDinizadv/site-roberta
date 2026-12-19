@@ -1299,7 +1299,19 @@ a.area-link:hover {
   color: var(--brown-dark);
   border-bottom-color: var(--brown-dark);
 }
-a.area-link:hover::after { transform: translateX(3px); }
+.area-detail a {
+  color: var(--brown);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(104, 59, 32, 0.45);
+  transition: color .2s ease, text-decoration-color .2s ease;
+}
+.area-detail a:hover {
+  color: var(--brown-dark);
+  text-decoration-color: var(--brown-dark);
+}
 .area-detail { display: none; font-size: 13.5px; color: #5A4636; border-top: 1px solid var(--line); padding-top: 14px; }
 .area-detail.open { display: block; }
 
